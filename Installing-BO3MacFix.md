@@ -14,7 +14,7 @@ BO3MacFix requires Wine 8.10 or higher, any older version has not been tested an
     1. Install Homebrew with the instructions on the website: https://brew.sh
     2. In a Terminal window, type `brew install --cask --no-quarantine wine-stable`
 
-macOS High Sierra and Mojave (10.13 - 10.14) are currently unsupported. The patch will work without Wine for Network Password and security fixes, but custom maps will fail to load. Support will be added in a future update.
+macOS High Sierra and Mojave (10.13 - 10.14) are currently unsupported. The patch will work without Wine for Network Password and security fixes, but custom maps will fail to load. ~~Support will be added in a future update.~~ Due to Steam dropping support for these two macOS versions, I won't be prioritising support as the game requires Steam to launch.
 
 <!-- We don't yet support 10.13.
 * **macOS High Sierra and Mojave (10.13-10.14):** Install Wine Staging 8.10.
